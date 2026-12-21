@@ -359,7 +359,7 @@ impl TunnelManager {
         let mut tunnels = self.tunnels.write();
         let mut stats = Vec::new();
 
-        for (_, tunnel) in tunnels.iter_mut() {
+        for tunnel in tunnels.values_mut() {
             if tunnel.state.status != TunnelStatus::Connected {
                 continue;
             }

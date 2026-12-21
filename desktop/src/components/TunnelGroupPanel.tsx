@@ -39,8 +39,8 @@ export function TunnelGroupPanel({
   }, []);
 
   useEffect(() => {
-    loadGroups();
-  }, [loadGroups]);
+    api.listGroups("local").then(setGroups);
+  }, []);
 
   const handleCreate = async () => {
     if (!name.trim() || selectedProfileIds.length === 0) return;

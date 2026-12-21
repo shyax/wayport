@@ -28,7 +28,11 @@ export function SSHKeyManager() {
   };
 
   useEffect(() => {
-    loadKeys();
+    api
+      .listSshKeys()
+      .then(setKeys)
+      .catch((e) => console.error("Failed to list SSH keys:", e))
+      .finally(() => setLoading(false));
   }, []);
 
   const handleCopyPublicKey = async (key: SshKeyInfo) => {
