@@ -1,8 +1,7 @@
-# After each release, update `version` and the sha256 values from the release's .sha256 files.
+# After each release, update the URLs and sha256 values from the release's .sha256 files.
 class Wayport < Formula
   desc "SSH tunnel manager for the terminal"
   homepage "https://github.com/shyax/wayport"
-  version "0.1.1"
   license "MIT"
 
   on_macos do
