@@ -69,6 +69,9 @@ function TypedLine({ shouldType }: { shouldType: boolean }) {
   );
 }
 
+const INSTALL_COMMAND =
+  "brew tap shyax/wayport https://github.com/shyax/wayport && brew install shyax/wayport/wayport";
+
 export default function Terminal() {
   const shouldReduceMotion = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
@@ -77,7 +80,7 @@ export default function Terminal() {
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText("brew install --cask wayport");
+      await navigator.clipboard.writeText(INSTALL_COMMAND);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -145,7 +148,7 @@ export default function Terminal() {
             ) : (
               <>
                 <CopyIcon />
-                brew install --cask wayport
+                Copy brew install
               </>
             )}
           </button>

@@ -60,7 +60,8 @@ Get the latest release from the [GitHub Releases](https://github.com/shyax/waypo
 **Homebrew** (macOS / Linux):
 
 ```bash
-brew install shyax/tap/wayport
+brew tap shyax/wayport https://github.com/shyax/wayport
+brew install shyax/wayport/wayport
 ```
 
 **Manual download** — grab the binary from [GitHub Releases](https://github.com/shyax/wayport/releases):

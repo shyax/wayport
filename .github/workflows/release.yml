@@ -154,7 +154,8 @@ jobs:
 
             **Install CLI via Homebrew:**
             ```
-            brew install shyax/tap/wayport
+            brew tap shyax/wayport https://github.com/shyax/wayport
+            brew install shyax/wayport/wayport
             ```
           releaseDraft: true
           prerelease: false
